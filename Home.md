@@ -1,0 +1,1 @@
+该项目整合了spring+springmvc+mybatis，使用springsession+cluster redis实现分布式session。配置nginx反向代理后，能负载到两台机器上并获取正确session
